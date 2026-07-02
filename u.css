@@ -1,0 +1,81 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+.header{
+	height: 100vh;
+}
+.logo{
+	height: 48px;
+	padding: 2px 10px;
+}
+
+
+.nav-item{
+  position: relative;
+  font-size: 19px;
+  color: #333;
+  font-weight: 300;
+  text-decoration: none;
+  font-family: russo one;
+}
+.nav-item ul{
+  display: inline-block;
+  position: relative;
+  color: #0087ca;
+}
+a:after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 3px;
+  bottom: -2px;
+  left: 0;
+  background-color: green;
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+a:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+.search-container{
+	margin-left: 100px;
+	margin-right: 10px;
+}
+.banner-area{
+  width:100%;
+  height: 80vh;
+  position: relative;
+background-position: 0;
+  background-repeat: no-repeat;
+  background-image: url(55.png);
+  margin-left: 0;
+  background-size: cover;
+}
+ .banner-area h1{
+  padding-top: 10%;
+  font-size: 50px;
+  
+  color: #fff;
+}
+.card{
+  transition: all 0.3s;
+}
+.card:hover{
+  transform: scale(1.1);
+}
+.footer a{
+  letter-spacing: 2px;
+  font-size: 20px;
+text-decoration: none;
+  font-weight: 100;
+  display: flex;
+  margin: 0 10px;
+position: relative;
+list-style: none;
+display: inline-block;
+  font-family:russon one;
+}
